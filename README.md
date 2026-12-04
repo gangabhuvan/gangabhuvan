@@ -203,7 +203,7 @@ SecureSense AI investigates, verifies, and explains the authenticity of financia
 # 📫 Connect With Me
 
 - 💼 **LinkedIn:** [linkedin.com/in/bhuvan-patri](https://www.linkedin.com/in/bhuvan-patri)
-- 💻 **GitHub:** [github.com/gangabhuvan](https://github.com/bhuvan-patri)
+- 💻 **GitHub:** [github.com/bhuvan-patri](https://github.com/bhuvan-patri)
 - 📧 **Email:** bhuvankumar.patri@gmail.com
 
 ---
